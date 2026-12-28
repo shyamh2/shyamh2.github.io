@@ -19,7 +19,7 @@ My research aims to answer three questions:
 
 3. How is this information used outside of markets? To what extent does finance and the financialization of services benefit society?
 
-These questions connect different areas of finance, and my work tackles them from an asset pricing perspective. Presently, I am studying the explosive growth of prediction markets as they provide an ideal setting to evaluate the above questions.
+These questions connect different areas of finance, and I am interested in exploring them from the lens of asset pricing. Presently, I am studying the explosive growth of prediction markets as they provide an ideal setting to evaluate the above questions.
 
 
 I was born in Dubai, United Arab Emirates and spent the first eighteen years of my life there. It is a fascinating and vibrant city I'm happy to call home.
